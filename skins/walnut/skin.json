@@ -1,0 +1,84 @@
+{
+ "format": 3,
+ "id": "walnut",
+ "name": "월넛 오픈릴",
+ "sub": "나무와 금속 릴 두 개",
+ "version": 1,
+ "motion": "flow",
+ "layout": "reel",
+ "lamp": "#FFF0DC",
+ "light": "#FF9E45",
+ "ambient": 0.24,
+ "body": [
+  "wood",
+  "#33180C",
+  "#9A5C34"
+ ],
+ "foot": [
+  "brushed",
+  "#4A4642"
+ ],
+ "foot_ink": "#D8C6A6",
+ "trim": [
+  "polished",
+  "#E8CDA6"
+ ],
+ "key": {
+  "mat": [
+   "brushed",
+   "#DAD6CF"
+  ],
+  "r": 10,
+  "icon": "#1B1815",
+  "lip": 0.7,
+  "dome": 0.12
+ },
+ "search": {
+  "mat": [
+   "satin",
+   "#F1E6D0"
+  ],
+  "ink": "#5B3A22"
+ },
+ "bay": {
+  "mat": [
+   "brushed",
+   "#4A4642"
+  ],
+  "r": 22,
+  "lamp": "#FFAE60",
+  "k": 0.18
+ },
+ "tape": {
+  "kind": "open",
+  "pack": "#4A2A19",
+  "hub": [
+   "brushed",
+   "#DEDCD8"
+  ],
+  "head": [
+   "paper",
+   "#F0E4CC"
+  ],
+  "ink": "#3A2212"
+ },
+ "counter": {
+  "plate": [
+   "brushed",
+   "#4A4642"
+  ],
+  "ink": "#E5D5B5",
+  "digit": "#FFE9C8"
+ },
+ "module": {
+  "kind": "vu",
+  "plate": [
+   "brushed",
+   "#4A4642"
+  ]
+ },
+ "meter": {
+  "face": "#FFE6C6",
+  "lamp": "#FF9840"
+ }
+}

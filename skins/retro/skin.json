@@ -1,0 +1,106 @@
+{
+ "format": 3,
+ "id": "retro",
+ "name": "선셋 레트로",
+ "sub": "진짜 테이프 사진",
+ "version": 1,
+ "motion": "flow",
+ "layout": "round",
+ "lamp": "#FFF7EC",
+ "light": "#FF7A2E",
+ "ambient": 0.34,
+ "screws": 0,
+ "body": [
+  "leather",
+  "#F3E4CA"
+ ],
+ "foot": [
+  "wood",
+  "#5E2C12",
+  "#B8703A"
+ ],
+ "foot_ink": "#FFF0D6",
+ "trim": [
+  "polished",
+  "#E9D3AC"
+ ],
+ "key": {
+  "mat": [
+   "satin",
+   "#FBF0DC"
+  ],
+  "r": 30,
+  "icon": "#8A3A14",
+  "lip": 0.6,
+  "dome": 0.2
+ },
+ "play": [
+  "gloss",
+  "#E2551A"
+ ],
+ "play_icon": "#FFF3DF",
+ "search": {
+  "mat": [
+   "satin",
+   "#FFF8EA"
+  ],
+  "ink": "#9A5A2E"
+ },
+ "bay": {
+  "mat": [
+   "satin",
+   "#E9D4AE"
+  ],
+  "r": 34
+ },
+ "tape": {
+  "kind": "photo",
+  "pack": "#4A2A1C",
+  "hub": [
+   "satin",
+   "#FFFFFF"
+  ],
+  "photo": {
+   "file": "tape.jpg",
+   "box": [
+    0.05923,
+    0.00683,
+    0.88041,
+    0.49715
+   ],
+   "round": 0.02733,
+   "hubs": [
+    [
+     0.32175,
+     0.23519
+    ],
+    [
+     0.67369,
+     0.23519
+    ]
+   ],
+   "r": 0.06093
+  },
+  "ink": "#4A220E"
+ },
+ "counter": {
+  "plate": [
+   "satin",
+   "#EBD8B4"
+  ],
+  "ink": "#7A3C1A",
+  "digit": "#FFF3DF"
+ },
+ "module": {
+  "kind": "eq",
+  "plate": [
+   "satin",
+   "#F6E7CB"
+  ],
+  "ink": "#7A3C1A",
+  "knob": [
+   "gloss",
+   "#E2551A"
+  ]
+ }
+}

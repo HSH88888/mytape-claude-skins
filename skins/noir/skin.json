@@ -1,0 +1,102 @@
+{
+ "format": 3,
+ "id": "noir",
+ "name": "누아르 마블",
+ "sub": "검은 대리석과 금",
+ "version": 1,
+ "motion": "dust",
+ "layout": "classic",
+ "lamp": "#FFF4E8",
+ "light": "#FFC46B",
+ "ambient": 0.2,
+ "body": [
+  "marble",
+  "#0B0B0D",
+  "#E0AE70"
+ ],
+ "foot": [
+  "marble",
+  "#08080A",
+  "#E0AE70"
+ ],
+ "foot_ink": "#E3BC78",
+ "trim": [
+  "polished",
+  "#EDBE84"
+ ],
+ "key": {
+  "mat": [
+   "gloss",
+   "#0A0A0C"
+  ],
+  "r": 16,
+  "icon": "#EBC07A",
+  "lip": 0.0,
+  "dome": 0.16
+ },
+ "play": [
+  "brushed",
+  "#E8B478"
+ ],
+ "play_icon": "#1A1206",
+ "search": {
+  "mat": [
+   "gloss",
+   "#0C0C0E"
+  ],
+  "ink": "#E3BC78"
+ },
+ "bay": {
+  "mat": [
+   "leather",
+   "#1A1614"
+  ],
+  "r": 28,
+  "lamp": "#FFC079",
+  "k": 0.35,
+  "glass": 0.9
+ },
+ "tape": {
+  "shell": [
+   "gloss",
+   "#0B0B0D"
+  ],
+  "label": [
+   "brushed",
+   "#EBC492"
+  ],
+  "art": "line",
+  "bands": [
+   "#1A1206"
+  ],
+  "ink": "#1A1206",
+  "window": [
+   "satin",
+   "#060505"
+  ],
+  "pack": "#2A1A12",
+  "hub": [
+   "polished",
+   "#EFC793"
+  ]
+ },
+ "counter": {
+  "plate": [
+   "gloss",
+   "#0A0A0C"
+  ],
+  "ink": "#E3BC78",
+  "digit": "#FFD48A"
+ },
+ "module": {
+  "kind": "vu",
+  "plate": [
+   "gloss",
+   "#0A0A0C"
+  ]
+ },
+ "meter": {
+  "face": "#FFEBD0",
+  "lamp": "#FFB066"
+ }
+}

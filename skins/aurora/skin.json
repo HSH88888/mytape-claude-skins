@@ -1,0 +1,87 @@
+{
+ "format": 3,
+ "id": "aurora",
+ "name": "오로라 글라스",
+ "sub": "유리 뒤로 흐르는 빛",
+ "version": 1,
+ "motion": "aurora",
+ "layout": "round",
+ "lamp": "#EEF4FF",
+ "light": "#8FF0FF",
+ "ambient": 0.35,
+ "screws": 0,
+ "body": [
+  "frost",
+  "#080C28"
+ ],
+ "foot_ink": "#DCE6FF",
+ "trim": [
+  "polished",
+  "#DCE4F5"
+ ],
+ "key": {
+  "mat": [
+   "frost",
+   "#E8F0FF"
+  ],
+  "r": 40,
+  "icon": "#FFFFFF",
+  "lip": 0.0,
+  "dome": 0.18
+ },
+ "play": [
+  "frost",
+  "#FFFFFF"
+ ],
+ "search": {
+  "mat": [
+   "frost",
+   "#FFFFFF"
+  ],
+  "ink": "#FFFFFF"
+ },
+ "bay": {
+  "mat": [
+   "frost",
+   "#FFFFFF"
+  ],
+  "r": 44
+ },
+ "tape": {
+  "shell": [
+   "clear",
+   "#8FA6E8"
+  ],
+  "label": [
+   "frost",
+   "#1A2366"
+  ],
+  "ink": "#FFFFFF",
+  "window": [
+   "frost",
+   "#0A1030"
+  ],
+  "pack": "#1B1A38",
+  "hub": [
+   "gloss",
+   "#F4F8FF"
+  ],
+  "hole": "#141A3C"
+ },
+ "counter": {
+  "plate": [
+   "frost",
+   "#FFFFFF"
+  ],
+  "ink": "#FFFFFF",
+  "digit": "#E8FBFF"
+ },
+ "module": {
+  "kind": "led",
+  "plate": [
+   "frost",
+   "#FFFFFF"
+  ],
+  "ink": "#FFFFFF"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "format": 3,
+ "skins": [
+  {
+   "id": "noir",
+   "name": "누아르 마블",
+   "sub": "검은 대리석과 금",
+   "version": 1,
+   "bytes": 1266,
+   "files": [
+    "skin.json"
+   ],
+   "thumb": "thumb.jpg"
+  },
+  {
+   "id": "walnut",
+   "name": "월넛 오픈릴",
+   "sub": "나무와 금속 릴 두 개",
+   "version": 1,
+   "bytes": 1061,
+   "files": [
+    "skin.json"
+   ],
+   "thumb": "thumb.jpg"
+  },
+  {
+   "id": "retro",
+   "name": "선셋 레트로",
+   "sub": "진짜 테이프 사진",
+   "version": 1,
+   "bytes": 436147,
+   "files": [
+    "skin.json",
+    "tape.jpg"
+   ],
+   "thumb": "thumb.jpg"
+  },
+  {
+   "id": "aurora",
+   "name": "오로라 글라스",
+   "sub": "유리 뒤로 흐르는 빛",
+   "version": 1,
+   "bytes": 1077,
+   "files": [
+    "skin.json"
+   ],
+   "thumb": "thumb.jpg"
+  }
+ ]
+}
